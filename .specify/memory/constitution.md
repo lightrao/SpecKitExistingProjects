@@ -1,50 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Version change: [CONSTITUTION_VERSION] → 1.0.0
+List of modified principles:
+- Simplicity & Readability: Added concrete definition.
+- Test-First Development (TDD): Added concrete definition and TDD cycle requirements.
+- Modular Design: Added (New principle).
+- Component & Style Reuse: Added (New principle).
+Added sections:
+- Technical Constraints: Established Vanilla JS/CSS/HTML as mandatory.
+- Development Workflow: Defined PR and review expectations.
+Removed sections: None.
+Templates requiring updates:
+- .specify/templates/plan-template.md (✅ updated)
+- .specify/templates/tasks-template.md (✅ updated)
+- README.md (✅ updated)
+Follow-up TODOs: None.
+-->
+
+# Mixed Arithmetic Calculator Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity & Readability
+Code must be clear, concise, and easy to understand for any developer. Avoid over-engineering and 
+prioritize maintainability. Complex solutions must be justified and documented.
+**Rationale**: Ensures the project remains accessible and reduces the cost of future changes.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test-First Development (TDD)
+All logic must be verified by tests before implementation. The Red-Green-Refactor cycle is strictly 
+enforced. No production code is written without a failing test first.
+**Rationale**: Guarantees high code quality, provides living documentation, and prevents regressions.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Modular Design
+Architecture must be composed of independent, decoupled modules with clear responsibilities. 
+Interfaces between modules must be well-defined and minimal.
+**Rationale**: Promotes scalability, simplifies testing, and allows for isolated upgrades.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Component & Style Reuse
+Maximize the reuse of existing UI components and CSS styles. Before creating something new, 
+check for existing patterns that can be adapted.
+**Rationale**: Ensures visual consistency while reducing development effort and bundle size.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Technical Constraints
+The project must be built using Vanilla HTML, CSS, and JavaScript. External frameworks (React, 
+Vue, etc.) are prohibited to maintain a zero-dependency runtime. Persistence must use CSV format.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+All features require a Specification, Implementation Plan, and Task List. Tests are mandatory 
+for all functional changes and must pass in the CI environment (Jest).
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other practices. Amendments require a version bump and 
+rationale documentation. All PRs must verify compliance with these principles.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-07 | **Last Amended**: 2026-01-07

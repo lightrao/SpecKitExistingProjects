@@ -15,8 +15,9 @@ A simple, readable, and robust calculator built with vanilla HTML, CSS, and Java
 
 This project is governed by the [Project Constitution](.specify/memory/constitution.md), which enforces:
 1. **Simplicity & Readability**: Code must be accessible and maintainable.
-2. **Test-First Development**: All logic must be verified by tests before implementation.
-3. **Vanilla Stack**: Strictly no frameworks like React or Vue.
+2. **Test-First Development (TDD)**: All logic must be verified by tests before implementation.
+3. **Modular Design**: Components should be decoupled and reusable.
+4. **Component & Style Reuse**: Maximize reuse of existing UI components and CSS styles.
 
 ## Installation
 

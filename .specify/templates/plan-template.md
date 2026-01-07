@@ -31,7 +31,10 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Simplicity & Readability**: Is the design over-engineered? Can a new dev understand this?
+- [ ] **Test-First Development**: Are tests defined for all logic before implementation?
+- [ ] **Modular Design**: Are components decoupled? Are interfaces well-defined?
+- [ ] **Component & Style Reuse**: Are we reusing existing CSS and UI components?
 
 ## Project Structure
 
