@@ -1,6 +1,6 @@
-# Mixed Arithmetic Calculator
+# Scientific Arithmetic Calculator
 
-A simple, readable, and robust calculator built with vanilla HTML, CSS, and JavaScript. This project follows strict Test-First Development (TDD) principles and provides a modular architecture for mathematical expression evaluation.
+A high-precision, modular calculator built for researchers using vanilla HTML, CSS, and JavaScript. This project follows strict Test-First Development (TDD) principles and provides a robust architecture for complex scientific expressions.
 
 ## Features
 
@@ -18,6 +18,7 @@ This project is governed by the [Project Constitution](.specify/memory/constitut
 2. **Test-First Development (TDD)**: All logic must be verified by tests before implementation.
 3. **Modular Design**: Components should be decoupled and reusable.
 4. **Component & Style Reuse**: Maximize reuse of existing UI components and CSS styles.
+5. **Scientific Accuracy & Precision**: Rigorous handling of precision and edge cases.
 
 ## Installation
 

@@ -35,6 +35,7 @@
 - [ ] **Test-First Development**: Are tests defined for all logic before implementation?
 - [ ] **Modular Design**: Are components decoupled? Are interfaces well-defined?
 - [ ] **Component & Style Reuse**: Are we reusing existing CSS and UI components?
+- [ ] **Scientific Accuracy & Precision**: Have precision limits and edge cases been addressed?
 
 ## Project Structure
 

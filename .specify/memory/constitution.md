@@ -1,14 +1,12 @@
 <!--
-Version change: [CONSTITUTION_VERSION] → 1.0.0
+Version change: 1.0.0 → 1.1.0
 List of modified principles:
-- Simplicity & Readability: Added concrete definition.
-- Test-First Development (TDD): Added concrete definition and TDD cycle requirements.
-- Modular Design: Added (New principle).
-- Component & Style Reuse: Added (New principle).
+- Simplicity & Readability: Retained.
+- Test-First Development (TDD): Retained.
+- Modular Design: Retained.
+- Component & Style Reuse: Retained.
 Added sections:
-- Technical Constraints: Established Vanilla JS/CSS/HTML as mandatory.
-- Development Workflow: Defined PR and review expectations.
-Removed sections: None.
+- Scientific Accuracy & Precision: New principle focusing on research-grade reliability.
 Templates requiring updates:
 - .specify/templates/plan-template.md (✅ updated)
 - .specify/templates/tasks-template.md (✅ updated)
@@ -16,7 +14,7 @@ Templates requiring updates:
 Follow-up TODOs: None.
 -->
 
-# Mixed Arithmetic Calculator Constitution
+# Scientific Arithmetic Calculator Constitution
 
 ## Core Principles
 
@@ -40,9 +38,15 @@ Maximize the reuse of existing UI components and CSS styles. Before creating som
 check for existing patterns that can be adapted.
 **Rationale**: Ensures visual consistency while reducing development effort and bundle size.
 
+### V. Scientific Accuracy & Precision
+Calculations must adhere to high-precision standards suitable for research. Edge cases involving 
+floating-point math and extreme ranges must be explicitly handled.
+**Rationale**: Researchers depend on exact results and predictable behavior in mathematical operations.
+
 ## Technical Constraints
 The project must be built using Vanilla HTML, CSS, and JavaScript. External frameworks (React, 
-Vue, etc.) are prohibited to maintain a zero-dependency runtime. Persistence must use CSV format.
+Vue, etc.) are prohibited. Persistence must use CSV format. Support for scientific notation 
+and high-precision math libraries (if needed) must be modular.
 
 ## Development Workflow
 All features require a Specification, Implementation Plan, and Task List. Tests are mandatory 
@@ -52,4 +56,4 @@ for all functional changes and must pass in the CI environment (Jest).
 This constitution supersedes all other practices. Amendments require a version bump and 
 rationale documentation. All PRs must verify compliance with these principles.
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-07 | **Last Amended**: 2026-01-07
+**Version**: 1.1.0 | **Ratified**: 2026-01-07 | **Last Amended**: 2026-01-07
