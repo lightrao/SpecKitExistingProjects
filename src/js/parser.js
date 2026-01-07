@@ -11,14 +11,25 @@ const ops = {
     '/': (a, b) => {
         if (b === 0) throw new Error('Cannot divide by zero');
         return a / b;
-    }
+    },
+    '^': (a, b) => Math.pow(a, b)
+};
+
+const functions = {
+    'sin': (a) => Math.sin(a),
+    'cos': (a) => Math.cos(a),
+    'tan': (a) => Math.tan(a),
+    'log': (a) => Math.log10(a),
+    'ln': (a) => Math.log(a),
+    'sqrt': (a) => Math.sqrt(a)
 };
 
 const precedence = {
     '+': 1,
     '-': 1,
     '*': 2,
-    '/': 2
+    '/': 2,
+    '^': 3
 };
 
 /**
@@ -31,24 +42,32 @@ const precedence = {
 export const calculate = (expression) => {
     if (!expression || typeof expression !== 'string') return 0;
 
-    // Tokenize: numbers (including decimals) and operators/parentheses
-    const tokens = expression.match(/\d+(\.\d+)?|[+\-*/()]/g);
+    // Tokenize: scientific words, numbers (including decimals), and operators/parentheses
+    const tokens = expression.match(/[a-z]+|\d+(\.\d+)?|[+\-*/()^]/g);
     if (!tokens) return 0;
 
     const values = [];
     const operators = [];
 
     const applyOp = () => {
-        if (values.length < 2) return;
         const op = operators.pop();
-        const right = values.pop();
-        const left = values.pop();
-        values.push(ops[op](left, right));
+        if (functions[op]) {
+            if (values.length < 1) return;
+            const arg = values.pop();
+            values.push(functions[op](arg));
+        } else if (ops[op]) {
+            if (values.length < 2) return;
+            const right = values.pop();
+            const left = values.pop();
+            values.push(ops[op](left, right));
+        }
     };
 
     for (const token of tokens) {
         if (!isNaN(token)) {
             values.push(parseFloat(token));
+        } else if (functions[token]) {
+            operators.push(token);
         } else if (token === '(') {
             operators.push(token);
         } else if (token === ')') {
@@ -56,11 +75,15 @@ export const calculate = (expression) => {
                 applyOp();
             }
             operators.pop(); // remove '('
+            // If the operator before '(' was a function, apply it now
+            if (operators.length && functions[operators[operators.length - 1]]) {
+                applyOp();
+            }
         } else if (ops[token]) {
             while (
                 operators.length &&
                 operators[operators.length - 1] !== '(' &&
-                precedence[operators[operators.length - 1]] >= precedence[token]
+                (precedence[operators[operators.length - 1]] || 0) >= precedence[token]
             ) {
                 applyOp();
             }

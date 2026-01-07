@@ -53,7 +53,7 @@ window.performCalculation = () => {
         // In a real application with a backend, we would POST this to /api/save-history
         console.log('Saving to CSV:', csvRow);
         
-        currentExpression = result.toString();
+        currentExpression = result.toFixed(8).replace(/\.?0+$/, '');
         updateDisplay();
     } catch (e) {
         display.textContent = 'Error';

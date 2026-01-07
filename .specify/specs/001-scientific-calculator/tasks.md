@@ -40,9 +40,9 @@
 
 ### Implementation for User Story 2
 
-- [ ] T009 [US2] Update `index.html` with new scientific button layout
-- [ ] T010 [US2] Update `src/css/style.css` to accommodate expanded keypad (responsive grid)
-- [ ] T011 [US2] Update `src/js/app.js` to bind new buttons to the parser
+- [x] T009 [US2] Update `index.html` with new scientific button layout
+- [x] T010 [US2] Update `src/css/style.css` to accommodate expanded keypad (responsive grid)
+- [x] T011 [US2] Update `src/js/app.js` to bind new buttons to the parser
 
 **Checkpoint**: UI is functional and triggers the correct scientific operations.
 
@@ -54,12 +54,12 @@
 
 ### Tests for User Story 3 (MANDATORY - TDD) ⚠️
 
-- [ ] T012 [P] [US3] Add integration tests for scientific history persistence in `tests/storage.test.js`
+- [x] T012 [P] [US3] Add integration tests for scientific history persistence in `tests/storage.test.js`
 
 ### Implementation for User Story 3
 
-- [ ] T013 [US3] Verify `src/js/storage.js` correctly handles scientific results (e.g., long decimals)
-- [ ] T014 [US3] Ensure history CSV records expressions with new functions correctly
+- [x] T013 [US3] Verify `src/js/storage.js` correctly handles scientific results (e.g., long decimals)
+- [x] T014 [US3] Ensure history CSV records expressions with new functions correctly
 
 **Checkpoint**: Scientific calculations are successfully logged to CSV.
 
